@@ -3,6 +3,7 @@
 [Bounties](https://github.com/ceramicnetwork/ceramic/labels/bounty) - open issues with a reward\
 [Projects](https://github.com/ceramicnetwork/ceramic/labels/project) - if you're looking for a bigger challenge and contribution\
 [Ideas](https://github.com/ceramicnetwork/ceramic/labels/idea) - if you want inspiration to build something cool
+[Ceramic Improvement Proposals](https://github.com/ceramicnetwork/CIP) - CIPs let anyone propose and contribute to changes to Ceramic Protocol 
 
 ## Get inspired
 [Ceramic Studio](https://github.com/ceramicstudio) - repo of products, services and tools built for Ceramic (including IDX and other identity products) \
@@ -14,3 +15,6 @@
 [Discord](chat.ceramic.network) - for questions, support and general discussion \
 [Community Calendar](https://calendar.google.com/calendar/b/3?cid=Y2VyYW1pYy5uZXR3b3JrX3JsNzFrcXZtNzE4ZGY4aWk2cDZzanNmbDdjQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20) - for community calls, core dev calls and working groups \
 [Follow us on twitter](http://twitter.com/ceramicnetwork) - for the latest news, updates and opportunities 
+
+## More
+CIPs
