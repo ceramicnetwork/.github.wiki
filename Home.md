@@ -10,6 +10,7 @@
 [Ceramic Awesome](https://github.com/ceramicnetwork/awesome) - browse previously created projects\
 [Tutorials](https://blog.ceramic.network/tag/tutorials/) - guides and exemplars to help you build\
 [Demos](https://www.youtube.com/watch?v=lCnc9H-vKzI&list=PL6E2ILktM1Juc1p8rgZIvg7NmI2NOwN5Z) - video demos from other projects \
+[Demo App](https://playground.ceramic.dev/) - simple application in a test environment\
 
 ## Join the community
 [Discord](chat.ceramic.network) - for questions, support and general discussion \
@@ -17,4 +18,4 @@
 [Follow us on twitter](http://twitter.com/ceramicnetwork) - for the latest news, updates and opportunities 
 
 ## More
-CIPs
+[Ceramic Improvement Proposals](https://github.com/ceramicnetwork/CIP)
