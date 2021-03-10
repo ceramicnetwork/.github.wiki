@@ -11,7 +11,7 @@
 [Tutorials](https://blog.ceramic.network/tag/tutorials/) - guides and exemplars to help you build\
 [Demos](https://www.youtube.com/watch?v=lCnc9H-vKzI&list=PL6E2ILktM1Juc1p8rgZIvg7NmI2NOwN5Z) - video demos from other projects \
 
-##Report issues
+## Report issues
 See [this info](https://github.com/ceramicnetwork/ceramic/wiki/Reporting-bugs-and-issues) on how to get support on issues you're having. 
 
 ## Join the community
