@@ -20,4 +20,5 @@ See [this info](https://github.com/ceramicnetwork/ceramic/wiki/Reporting-bugs-an
 [Follow us on twitter](http://twitter.com/ceramicnetwork) - for the latest news, updates and opportunities 
 
 ## More
-[Ceramic Improvement Proposals](https://github.com/ceramicnetwork/CIP)
+[Ceramic Improvement Proposals](https://github.com/ceramicnetwork/CIP) \
+[Roadmap](https://github.com/ceramicnetwork/ceramic/wiki/Ceramic-core-roadmap)
