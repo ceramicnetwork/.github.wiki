@@ -1,5 +1,5 @@
 ## Opportunities to contribute
-[Good first issues](https://github.com/ceramicnetwork/ceramic/labels/bounty) - great place to start; also check the [js-ceramic](https://github.com/ceramicnetwork/js-ceramic/labels/good%20first%20issue) and [js-idx](https://github.com/ceramicstudio/js-idx/labels/good%20first%20issue) repos \
+[Good first issues](https://github.com/ceramicnetwork/js-ceramic/labels/good%20first%20issue) - great place to start; check the [js-ceramic](https://github.com/ceramicnetwork/js-ceramic/labels/good%20first%20issue) and [js-idx](https://github.com/ceramicstudio/js-idx/labels/good%20first%20issue) repos \
 [Bounties](https://github.com/ceramicnetwork/ceramic/labels/bounty) - open issues with a reward\
 [Projects](https://github.com/ceramicnetwork/ceramic/labels/project) - if you're looking for a bigger challenge and contribution\
 [Ideas](https://github.com/ceramicnetwork/ceramic/labels/idea) - if you want inspiration to build something cool\
