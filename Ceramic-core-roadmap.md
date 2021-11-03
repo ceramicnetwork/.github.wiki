@@ -1,3 +1,5 @@
+> This page is stale and will be updated (November 2021).
+
 # Network Status
 Ceramic is currently on testnet and open to all to begin development and testing. learn more about the Clay testnet [here](https://blog.ceramic.network/ceramic-network-clay-testnet/).\
 An initial mainnet release is slated for April 2021 as part of an Early Launch Program ([apply here](https://3boxlabs.typeform.com/to/XizKdGH2)). A full, open mainnet release is slated for early summer 2021. 
